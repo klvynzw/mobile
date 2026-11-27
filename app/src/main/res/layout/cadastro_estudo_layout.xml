@@ -5,10 +5,90 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:padding="30dp"
     tools:context=".CadastroEstudoActivity">
 
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Cadastro de Estudo"
+        android:textAllCaps="true"
+        android:textStyle="bold"
+        android:textSize="29sp"
+        android:layout_gravity="center"
+        android:layout_marginTop="15dp"
+        />
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_marginTop="30dp"
+        android:layout_height="wrap_content">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Disciplina"
+            />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_marginTop="30dp"
+        android:layout_height="wrap_content">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Atividade"
+            android:padding="50dp"
+            />
+    </com.google.android.material.textfield.TextInputLayout>
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_marginTop="30dp"
+        android:layout_height="wrap_content">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Horas Estudadas"
+            android:padding="15dp"
+            />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <LinearLayout
+        android:layout_marginTop="30dp"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center">
+
+        <Button
+            android:id="@+id/bSalvar"
+            android:layout_width="150dp"
+            android:layout_height="60dp"
+            android:text="SALVAR"
+            />
+        <Button
+            android:id="@+id/bLimpar"
+            android:layout_marginLeft="22.5dp"
+            android:layout_width="150dp"
+            android:layout_height="60dp"
+            android:text="LIMPAR"
+            />
+        </LinearLayout>
+
+    <Button
+        android:id="@+id/bVoltarca"
+        android:layout_marginTop="100dp"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:text="Voltar ao Menu"
+        android:layout_gravity="center"
+        android:background="#0000"
+        android:textColor="@color/black"
+        />
+
+
+
 </LinearLayout>

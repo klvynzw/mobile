@@ -55,7 +55,7 @@ public class MenuPrincipalActivity extends AppCompatActivity {
         bConsultar.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-                startActivity(new Intent(getApplicationContext(), ConsultaEstudoActivity.class));
+                startActivity(new Intent(getApplicationContext(), ResumoEstudoActivity.class));
                 finish();
             }
         });

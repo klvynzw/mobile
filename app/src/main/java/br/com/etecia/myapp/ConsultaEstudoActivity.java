@@ -13,7 +13,7 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
 public class ConsultaEstudoActivity extends AppCompatActivity {
-Button bVoltarMenu;
+Button bVoltarMenu, bSalvar;
     @SuppressLint("MissingInflatedId")
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -25,13 +25,19 @@ Button bVoltarMenu;
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
-
+        bSalvar = findViewById(R.id.bSalvar);
         bVoltarMenu = findViewById(R.id.bVoltarMenu);
         bVoltarMenu.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
                 startActivity(new Intent(getApplicationContext(), MenuPrincipalActivity.class));
                 finish();
+            }
+        });
+        bSalvar.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                startActivity(new Intent(getApplicationContext(), CadastroEstudoActivity.class));
             }
         });
     }

@@ -37,7 +37,7 @@ Button bSalvar;
         bSalvar.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-                startActivity(new Intent(getApplicationContext(), ResumoEstudoActivity.class));
+                startActivity(new Intent(getApplicationContext(), ConsultaEstudoActivity.class));
                 finish();
             }
         });
